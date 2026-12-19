@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: todo-delete-tasks-api
-        image: containerregistryloukesh.azurecr.io/todo-delete-tasks-api:v1
+        image: containerregistryloukesh.azurecr.io/todo-delete-tasks-api:6f540e07f05a0cdaccf9a762bec7c75f17fdb98b
         ports:
         - containerPort: 8000
         env:
